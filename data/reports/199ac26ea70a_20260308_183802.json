@@ -1,0 +1,165 @@
+{
+  "report_id": "199ac26ea70a_20260308_183802",
+  "generated_at": "2026-03-08T18:38:02.277508",
+  "file": {
+    "stored_path": "C:\\Compliance-Assistant\\data\\uploads\\199ac26ea70a_Nervoc-CSA-updated Jun20.2024-Rev01(Samer-Signed).pdf",
+    "file_type": "document",
+    "original_name": "Nervoc-CSA-updated Jun20.2024-Rev01(Samer-Signed).pdf",
+    "file_id": "199ac26ea70a"
+  },
+  "processing": {
+    "steps_completed": [
+      "load_content",
+      "classify_and_extract",
+      "quality_gate",
+      "compliance_check"
+    ],
+    "confidence_score": 0.45,
+    "errors": []
+  },
+  "extracted_data": {
+    "document_type": "contract",
+    "parties": [
+      {
+        "name": "Nurvu Corp.",
+        "registered_address": "Dubai Solicon Oasais"
+      },
+      {
+        "name": "Samer Abi Faraj",
+        "registered_address": ""
+      }
+    ],
+    "effective_date": "2024-06-11",
+    "expiry_date": null,
+    "value": null,
+    "governing_law": "Companies Law in consonance with the DIFC regulatory",
+    "key_obligations": [
+      "Nurvu Corp. shall be registered, operates, as a subsidiary of the Holding Company Nurvu Corp. and shall be incorporated under it.",
+      "Mr. Samer Abi Faraj shall assume the responsibilities of the CEO and Executive Board Member as per the annexed \u2018Scope of Responsibilities\u2019",
+      "Mr. Lewaa Chaaban, in his capacity as the holding company\u2019s CEO and Chairman shall assume the Responsibility of the Board Chair",
+      "Mr. Waill Moustafa in his capacity as the holding company\u2019s COO shall assume the Responsibility of group COO and Executive Board Member",
+      "The Shareholders intend to carry out the Business (as defined below) through the Company.",
+      "Each Shareholder will have their own voting rights, and such right will be exercised by the Parties at various levels and depending on the nature of decision that is required to be undertaken for the Company.",
+      "The Company hereby has the right to undertake and inculcate the use of Super-Majority Powers, in decisions which are critical and such decisions require approval from majority of the Shareholders of the Company.",
+      "The Company, and its subsidiaries, will be required to maintain the strict non-compete policy."
+    ],
+    "termination_conditions": null,
+    "auto_renewal": null,
+    "dispute_resolution": null,
+    "missing_elements": []
+  },
+  "compliance": {
+    "overall_status": "FAIL",
+    "total_checks": 12,
+    "passed": 1,
+    "high_severity_issues": 7,
+    "medium_severity_issues": 4,
+    "flags": [
+      {
+        "rule_id": "RULE-001",
+        "category": "documentation",
+        "description": "All contracts must specify governing jurisdiction",
+        "severity": "high",
+        "status": "PRESENT",
+        "detail": "The document specifies the governing law as 'Companies Law in consonance with the DIFC regulatory'.",
+        "check_confidence": "high"
+      },
+      {
+        "rule_id": "RULE-002",
+        "category": "documentation",
+        "description": "Contracts must include expiry or review date",
+        "severity": "medium",
+        "status": "MISSING",
+        "detail": "The document does not include an expiry date or review date. The extracted data shows that 'expiry_date' is null.",
+        "check_confidence": "high"
+      },
+      {
+        "rule_id": "RULE-003",
+        "category": "safety",
+        "description": "Physical inspection reports must document condition score",
+        "severity": "high",
+        "status": "NOT_APPLICABLE",
+        "detail": "Rule applies to ['inspection', 'report'], document is 'contract'"
+      },
+      {
+        "rule_id": "RULE-004",
+        "category": "meeting",
+        "description": "Meeting records must document attendees and decisions",
+        "severity": "medium",
+        "status": "NOT_APPLICABLE",
+        "detail": "Rule applies to ['meeting_transcript', 'meeting_notes'], document is 'contract'"
+      },
+      {
+        "rule_id": "AUTO-KEYWORD",
+        "category": "auto_detection",
+        "description": "Alert keywords detected in document",
+        "severity": "medium",
+        "status": "FLAGGED",
+        "detail": "Keywords found: critical"
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Missing Registered Address",
+        "severity": "high",
+        "detail": "Samer Abi Faraj's registered address is missing.",
+        "recommendation": "Provide Samer Abi Faraj's registered address."
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Expiry Date Not Specified",
+        "severity": "high",
+        "detail": "The contract does not specify an expiry date.",
+        "recommendation": "Specify an expiry date for the contract."
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Contract Value Not Specified",
+        "severity": "high",
+        "detail": "The contract value is not specified.",
+        "recommendation": "Specify the contract value."
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Termination Conditions Not Defined",
+        "severity": "high",
+        "detail": "The contract does not include termination conditions.",
+        "recommendation": "Define termination conditions for the contract."
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Auto-Renewal Not Specified",
+        "severity": "high",
+        "detail": "The contract does not specify whether it will auto-renew.",
+        "recommendation": "Specify whether the contract will auto-renew and under what conditions."
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Dispute Resolution Mechanism Not Defined",
+        "severity": "high",
+        "detail": "The contract does not include a dispute resolution mechanism.",
+        "recommendation": "Define a dispute resolution mechanism for the contract."
+      },
+      {
+        "rule_id": "LLM-DETECTED",
+        "category": "ai_review",
+        "status": "FLAGGED",
+        "description": "Incomplete Key Obligations",
+        "severity": "medium",
+        "detail": "The key obligations section is incomplete, missing specific details for each obligation.",
+        "recommendation": "Provide more detailed information for each key obligation."
+      }
+    ]
+  }
+}

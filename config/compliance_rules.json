@@ -1,0 +1,42 @@
+{
+  "version": "1.1",
+  "industry": "general",
+  "rules": [
+    {
+      "id": "RULE-001",
+      "category": "documentation",
+      "description": "All contracts must specify governing jurisdiction",
+      "check_for": ["governing law", "jurisdiction", "venue"],
+      "severity": "high",
+      "applies_to": ["contract"]
+    },
+    {
+      "id": "RULE-002",
+      "category": "documentation",
+      "description": "Contracts must include expiry or review date",
+      "check_for": ["expiry date", "review date", "term", "duration"],
+      "severity": "medium",
+      "applies_to": ["contract"]
+    },
+    {
+      "id": "RULE-003",
+      "category": "safety",
+      "description": "Physical inspection reports must document condition score",
+      "check_for": ["condition", "rating", "score", "assessment"],
+      "severity": "high",
+      "applies_to": ["inspection", "report"]
+    },
+    {
+      "id": "RULE-004",
+      "category": "meeting",
+      "description": "Meeting records must document attendees and decisions",
+      "check_for": ["attendees", "present", "decided", "agreed"],
+      "severity": "medium",
+      "applies_to": ["meeting_transcript", "meeting_notes"]
+    }
+  ],
+  "auto_flag_keywords": [
+    "non-compliant", "violation", "overdue", "expired",
+    "missing", "incomplete", "urgent", "critical"
+  ]
+}
